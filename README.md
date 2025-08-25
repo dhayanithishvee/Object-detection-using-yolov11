@@ -1,7 +1,9 @@
 Object Tracking Module with YOLOv11 and Streamlit
+
 This project implements an object tracking module using the YOLOv11 model and the Streamlit framework. It allows users to upload a video file and see real-time object detection and tracking results directly in their web browser.
 
 Features
+
 Object Detection: Utilizes the powerful YOLOv11 model to identify various objects within video frames.
 Object Tracking: Provides basic object tracking by drawing bounding boxes and displaying class names and confidence scores around detected objects.
 Streamlit Interface: Offers a user-friendly web interface for uploading videos and viewing the processed output.
